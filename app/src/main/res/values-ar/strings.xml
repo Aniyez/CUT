@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CUT</string>
+    <string name="error_unknown">خطأ غير معروف</string>
+    <string name="error_codec_unsupported">ترميز الفيديو هذا غير مدعوم من قبل أجهزة جهازك.</string>
+    <string name="error_decoder_config_unsupported">لا يمكن لهذا الجهاز فك ترميز تكوين فيديو المصدر هذا.</string>
+    <string name="error_encoder_config_unsupported">لا يمكن لهذا الجهاز ترميز تكوين المخرجات المحدد.</string>
+    <string name="error_huawei_muxer">قد تكون هذه المشكلة ناتجة عن جهازك المحدد. يرجى محاولة إعادة تشغيل جهازك.</string>
+</resources>

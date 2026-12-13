@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="edge_audio_copy_blocked">此原音轨无法复制到 MP4。请在「音频」中改选 AAC。</string>
+</resources>

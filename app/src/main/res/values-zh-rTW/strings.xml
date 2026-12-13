@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CUT</string>
+    <string name="error_unknown">未知錯誤</string>
+    <string name="error_codec_unsupported">此影片編解碼器不受您的裝置硬體支援。</string>
+    <string name="error_decoder_config_unsupported">此裝置無法解碼此源影片設定。</string>
+    <string name="error_encoder_config_unsupported">此裝置無法編碼選定的輸出設定。</string>
+    <string name="error_huawei_muxer">此問題可能是由您的特定裝置引起的。請嘗試重啟裝置。</string>
+</resources>

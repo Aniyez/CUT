@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CUT</string>
+    <string name="error_unknown">Unknown error</string>
+    <string name="error_codec_unsupported">This video codec is not supported by your device hardware.</string>
+    <string name="error_decoder_config_unsupported">This device can\'t decode this source video configuration.</string>
+    <string name="error_encoder_config_unsupported">This device can\'t encode the selected output configuration.</string>
+    <string name="error_huawei_muxer">This issue may be caused by your specific device. Please try restarting your device.</string>
+</resources>

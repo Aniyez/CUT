@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CUT</string>
+    <string name="error_unknown">不明なエラー</string>
+    <string name="error_codec_unsupported">このビデオコーデックはお使いの端末のハードウェアでサポートされていません。</string>
+    <string name="error_decoder_config_unsupported">この端末はこのソースビデオ設定をデコードできません。</string>
+    <string name="error_encoder_config_unsupported">この端末は選択された出力設定をエンコードできません。</string>
+    <string name="error_huawei_muxer">この問題は、お使いの特定の端末が原因である可能性があります。端末を再起動してみてください。</string>
+</resources>

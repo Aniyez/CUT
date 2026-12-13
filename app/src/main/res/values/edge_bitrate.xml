@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="edge_audio_copy_blocked">The original audio cannot be copied into this MP4. Choose AAC under Audio.</string>
+</resources>
